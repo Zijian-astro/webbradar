@@ -1,46 +1,42 @@
 {
- "generated": "2026-12-03T08:15:35Z",
+ "generated": "2026-12-04T08:08:41Z",
  "steps": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-03T08:15:35Z",
-   "n": 238,
+   "at": "2026-12-04T08:08:41Z",
+   "n": 230,
    "files": [
-    "20261108_report_20261110.txt",
     "20261115_report_20261113.txt",
     "20261124_report_20261119.txt",
-    "20261130_report_20261130.txt"
+    "20261130_report_20261130.txt",
+    "20261207_report_20261203.txt"
    ]
   },
   "catalog": {
    "ok": true,
-   "at": "2026-12-03T08:15:35Z",
+   "at": "2026-12-04T08:08:41Z",
    "n": 1983,
    "fetched": "2026-11-30T08:59:41Z"
   },
   "releases": {
    "ok": true,
-   "at": "2026-12-03T08:15:35Z",
-   "n": 553
+   "at": "2026-12-04T08:08:41Z",
+   "n": 541
   },
   "watch": {
    "ok": true,
-   "at": "2026-12-03T08:15:35Z",
+   "at": "2026-12-04T08:08:41Z",
    "tracked": 231,
-   "visits": 1307
+   "visits": 1306
   },
   "programs": {
    "ok": true,
-   "at": "2026-12-03T08:15:35Z",
-   "n": 425
+   "at": "2026-12-04T08:08:41Z",
+   "n": 422
   }
  },
  "errors": [
-  "visit status: https://www.stsci.edu/jwst-program-info/visits/?program=10518&download= -> <urlopen error [Errno 111] Connection refused>",
-  "visit status: https://www.stsci.edu/jwst-program-info/visits/?program=10455&download= -> <urlopen error [Errno 111] Connection refused>",
-  "visit status: https://www.stsci.edu/jwst-program-info/visits/?program=10631&download= -> <urlopen error timed out>",
-  "visit status: https://www.stsci.edu/jwst-program-info/visits/?program=11173&download= -> <urlopen error [Errno 111] Connection refused>",
-  "visit status: https://www.stsci.edu/jwst-program-info/visits/?program=11052&download= -> <urlopen error timed out>"
+  "visit status: https://www.stsci.edu/jwst-program-info/visits/?program=10790&download= -> <urlopen error timed out>"
  ],
  "sources": {
   "schedule": "https://www.stsci.edu/jwst/science-execution/observing-schedules",
