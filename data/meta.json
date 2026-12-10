@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-09T11:58:30Z",
+ "generated": "2026-12-10T03:38:59Z",
  "steps": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-09T11:58:30Z",
+   "at": "2026-12-10T03:38:59Z",
    "n": 233,
    "files": [
     "20261115_report_20261113.txt",
@@ -14,28 +14,33 @@
   },
   "catalog": {
    "ok": true,
-   "at": "2026-12-09T11:58:30Z",
+   "at": "2026-12-10T03:38:59Z",
    "n": 1983,
    "fetched": "2026-12-08T02:34:16Z"
   },
   "releases": {
    "ok": true,
-   "at": "2026-12-09T11:58:30Z",
-   "n": 655
+   "at": "2026-12-10T03:38:59Z",
+   "n": 593
   },
   "watch": {
    "ok": true,
-   "at": "2026-12-09T11:58:30Z",
+   "at": "2026-12-10T03:38:59Z",
    "tracked": 231,
-   "visits": 1290
+   "visits": 1289
   },
   "programs": {
    "ok": true,
-   "at": "2026-12-09T11:58:30Z",
-   "n": 429
+   "at": "2026-12-10T03:38:59Z",
+   "n": 425
   }
  },
- "errors": [],
+ "errors": [
+  "visit status: https://www.stsci.edu/jwst-program-info/visits/?program=12063&download= -> <urlopen error [Errno 111] Connection refused>",
+  "visit status: https://www.stsci.edu/jwst-program-info/visits/?program=11567&download= -> <urlopen error [Errno 111] Connection refused>",
+  "visit status: https://www.stsci.edu/jwst-program-info/visits/?program=10116&download= -> <urlopen error [Errno 111] Connection refused>",
+  "visit status: https://www.stsci.edu/jwst-program-info/visits/?program=12587&download= -> <urlopen error [Errno 111] Connection refused>"
+ ],
  "sources": {
   "schedule": "https://www.stsci.edu/jwst/science-execution/observing-schedules",
   "approved": "https://www.stsci.edu/jwst/science-execution/approved-programs",
