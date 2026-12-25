@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-24T19:14:37Z",
+ "generated": "2026-12-25T06:57:31Z",
  "steps": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-24T19:14:37Z",
+   "at": "2026-12-25T06:57:31Z",
    "n": 285,
    "files": [
     "20261207_report_20261207.txt",
@@ -14,30 +14,28 @@
   },
   "catalog": {
    "ok": true,
-   "at": "2026-12-24T19:14:37Z",
+   "at": "2026-12-25T06:57:31Z",
    "n": 1988,
    "fetched": "2026-12-22T14:37:28Z"
   },
   "releases": {
    "ok": true,
-   "at": "2026-12-24T19:14:37Z",
+   "at": "2026-12-25T06:57:31Z",
    "n": 667
   },
   "watch": {
    "ok": true,
-   "at": "2026-12-24T19:14:37Z",
+   "at": "2026-12-25T06:57:31Z",
    "tracked": 229,
-   "visits": 1248
+   "visits": 1247
   },
   "programs": {
    "ok": true,
-   "at": "2026-12-24T19:14:37Z",
+   "at": "2026-12-25T06:57:31Z",
    "n": 431
   }
  },
- "errors": [
-  "program fields (MAST): MAST: ERROR Request failed.  If this problem persists, please notify archive[at]stsci.edu.'"
- ],
+ "errors": [],
  "sources": {
   "schedule": "https://www.stsci.edu/jwst/science-execution/observing-schedules",
   "approved": "https://www.stsci.edu/jwst/science-execution/approved-programs",
