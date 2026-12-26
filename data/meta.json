@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-26T06:38:48Z",
+ "generated": "2026-12-26T13:44:54Z",
  "steps": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-26T06:38:48Z",
+   "at": "2026-12-26T13:44:54Z",
    "n": 285,
    "files": [
     "20261207_report_20261207.txt",
@@ -14,28 +14,33 @@
   },
   "catalog": {
    "ok": true,
-   "at": "2026-12-26T06:38:48Z",
+   "at": "2026-12-26T13:44:54Z",
    "n": 1988,
    "fetched": "2026-12-22T14:37:28Z"
   },
   "releases": {
-   "ok": true,
+   "ok": false,
    "at": "2026-12-26T06:38:48Z",
-   "n": 668
+   "n": 668,
+   "error": "MAST: ERROR Request failed.  If this problem persists, please notify archive[at]stsci.edu.'",
+   "failed_at": "2026-12-26T13:44:54Z"
   },
   "watch": {
    "ok": true,
-   "at": "2026-12-26T06:38:48Z",
+   "at": "2026-12-26T13:44:54Z",
    "tracked": 229,
-   "visits": 1246
+   "visits": 1245
   },
   "programs": {
    "ok": true,
-   "at": "2026-12-26T06:38:48Z",
+   "at": "2026-12-26T13:44:54Z",
    "n": 432
   }
  },
- "errors": [],
+ "errors": [
+  "releases: MAST: ERROR Request failed.  If this problem persists, please notify archive[at]stsci.edu.'",
+  "program fields (MAST): MAST: ERROR Request failed.  If this problem persists, please notify archive[at]stsci.edu.'"
+ ],
  "sources": {
   "schedule": "https://www.stsci.edu/jwst/science-execution/observing-schedules",
   "approved": "https://www.stsci.edu/jwst/science-execution/approved-programs",
