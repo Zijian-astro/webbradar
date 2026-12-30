@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-30T07:16:36Z",
+ "generated": "2026-12-30T19:53:46Z",
  "steps": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-30T07:16:36Z",
+   "at": "2026-12-30T19:53:46Z",
    "n": 285,
    "files": [
     "20261207_report_20261207.txt",
@@ -14,28 +14,33 @@
   },
   "catalog": {
    "ok": true,
-   "at": "2026-12-30T07:16:36Z",
+   "at": "2026-12-30T19:53:46Z",
    "n": 1988,
    "fetched": "2026-12-29T20:28:05Z"
   },
   "releases": {
    "ok": true,
-   "at": "2026-12-30T07:16:36Z",
-   "n": 670
+   "at": "2026-12-30T19:53:46Z",
+   "n": 669
   },
   "watch": {
    "ok": true,
-   "at": "2026-12-30T07:16:36Z",
+   "at": "2026-12-30T19:53:46Z",
    "tracked": 229,
    "visits": 1239
   },
   "programs": {
    "ok": true,
-   "at": "2026-12-30T07:16:36Z",
+   "at": "2026-12-30T19:53:46Z",
    "n": 430
   }
  },
- "errors": [],
+ "errors": [
+  "visit status: https://www.stsci.edu/jwst-program-info/visits/?program=9433&download= -> <urlopen error timed out>",
+  "visit status: https://www.stsci.edu/jwst-program-info/visits/?program=10149&download= -> <urlopen error timed out>",
+  "visit status: https://www.stsci.edu/jwst-program-info/visits/?program=11605&download= -> <urlopen error timed out>",
+  "visit status: https://www.stsci.edu/jwst-program-info/visits/?program=11618&download= -> <urlopen error timed out>"
+ ],
  "sources": {
   "schedule": "https://www.stsci.edu/jwst/science-execution/observing-schedules",
   "approved": "https://www.stsci.edu/jwst/science-execution/approved-programs",
